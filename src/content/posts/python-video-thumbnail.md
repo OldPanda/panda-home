@@ -3,7 +3,7 @@ title: 用 Python 代码生成视频的缩略图
 pubDate: 2019-10-01 22:03 PST
 categories: ["聊聊技术"]
 tags: Python, Reddit, FFmpeg
-heroImage: /images/blog/girl-camera.jpg
+heroImage: /images/blog/python-video-thumbnail/girl-camera.jpg
 heroImageDescription: Photo by Kit Junglist on Unsplash
 ---
 

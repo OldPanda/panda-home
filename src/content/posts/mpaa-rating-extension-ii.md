@@ -3,7 +3,7 @@ title: 利用最近的闲暇，重新上线了 MPAA 电影分级插件
 pubDate: 2020-05-11 21:57 PST
 categories: ["随便聊聊"]
 tags: AWS, Amazon API Gateway, AWS Lambda, MPAA, Go, Chrome, Firefox, Edge, PostgreSQL, MPAA, 插件, 豆瓣
-heroImage: /images/blog/movie-projector-ii-scaled.jpg
+heroImage: /images/blog/mpaa-rating-extension-ii/movie-projector-ii-scaled.jpg
 heroImageDescription: Photo by Noom Peerapong on Unsplash
 ---
 

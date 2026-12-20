@@ -3,7 +3,7 @@ title: 湾区初级码农理财经验谈
 pubDate: 2020-01-05 17:32 PST
 categories: ["随便聊聊"]
 tags: 湾区, 理财, 生活, 码农, 闷声大发财
-heroImage: /images/blog/coin-jar-scaled.jpg
+heroImage: /images/blog/bay-area-financial-management-101/coin-jar-scaled.jpg
 heroImageDescription: Photo by Michael Longmire on Unsplash
 ---
 

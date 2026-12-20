@@ -3,7 +3,7 @@ title: 尼尔：自动人形
 pubDate: 2023-01-10 22:30 PST
 categories: ["聊聊游戏"]
 tags: "NieR: Automata, 尼尔：自动人形, 游戏评测"
-heroImage: /images/blog/nier-automata.jpeg
+heroImage: /images/blog/review-of-nier-automata/nier-automata.jpeg
 heroImageDescription: "Credit: https://www.trustedreviews.com/reviews/nier-automata-become-as-gods-edition"
 ---
 

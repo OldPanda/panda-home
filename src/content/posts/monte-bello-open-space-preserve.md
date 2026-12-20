@@ -3,7 +3,7 @@ title: 游湾区西山岭
 pubDate: 2018-12-25 22:03 PST
 categories: ["聊聊旅行"]
 tags: Monte Bello Open Space Preserve, 游记, 湾区
-heroImage: /images/blog/forest-creek.jpg
+heroImage: /images/blog/monte-bello-open-space-preserve/forest-creek.jpg
 heroImageDescription: Photo by Cory Schadt on Unsplash
 ---
 

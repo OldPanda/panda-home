@@ -3,7 +3,7 @@ title: 把博客从 DigitalOcean 搬到了 AWS
 pubDate: 2020-02-03 21:47 PST
 categories: ["聊聊技术"]
 tags: AWS, DigitalOcean, https, WordPress, 博客迁移, Amazon Lightsail
-heroImage: /images/blog/above-cloud-scaled.jpg
+heroImage: /images/blog/wordpress-digitalocean-to-aws/above-cloud-scaled.jpg
 ---
 
 > 我一个 DigitalOcean 的用户，怎么就转移到了 AWS 呢？
@@ -14,13 +14,13 @@ heroImage: /images/blog/above-cloud-scaled.jpg
 
 后来偶然一次在 AWS 界面闲逛，发现了 [Lightsail](https://aws.amazon.com/lightsail/) 这个服务，有点儿类似于 DigitalOcean 的 Marketplace ，也提供了一些常用的软件预装在云服务器上，关键是比 DigitalOcean 便宜了许多。[当年](https://old-panda.com/posts/hello-world/) DigitalOcean 给我开的价是一个月十块钱，后来我给博客加了个备份，文件放在他们自家的 [Space](https://www.digitalocean.com/docs/spaces/) 上，起步价五块一个月，这样下来维护这个网站一个月的开销就是十五块。然而同样的服务如果用 AWS 的话，就少了十块钱还多（对不起，实在太穷了）。下表是一个简单的价格比较。
 
-<table><tbody><tr><td>云服务商</td><td class="has-text-align-center" data-align="center"><img class="wp-image-634" style="width: 200px;" src="/images/blog/DO_Logo_Horizontal_Blue.png" alt=""></td><td class="has-text-align-center" data-align="center"><img class="wp-image-636" style="width: 100px;" src="/images/blog/aws-logo.png" alt=""></td></tr><tr><td>服务器</td><td class="has-text-align-center" data-align="center">$10/月</td><td class="has-text-align-center" data-align="center">$3.5/月</td></tr><tr><td>备份存储</td><td class="has-text-align-center" data-align="center">$5/月</td><td class="has-text-align-center" data-align="center">$0.023/月</td></tr><tr><td>总计</td><td class="has-text-align-center" data-align="center">$15/月</td><td class="has-text-align-center" data-align="center">$3.523/月</td></tr></tbody></table>
+<table><tbody><tr><td>云服务商</td><td class="has-text-align-center" data-align="center"><img class="wp-image-634" style="width: 200px;" src="/images/blog/wordpress-digitalocean-to-aws/DO_Logo_Horizontal_Blue.png" alt=""></td><td class="has-text-align-center" data-align="center"><img class="wp-image-636" style="width: 100px;" src="/images/blog/wordpress-digitalocean-to-aws/aws-logo.png" alt=""></td></tr><tr><td>服务器</td><td class="has-text-align-center" data-align="center">$10/月</td><td class="has-text-align-center" data-align="center">$3.5/月</td></tr><tr><td>备份存储</td><td class="has-text-align-center" data-align="center">$5/月</td><td class="has-text-align-center" data-align="center">$0.023/月</td></tr><tr><td>总计</td><td class="has-text-align-center" data-align="center">$15/月</td><td class="has-text-align-center" data-align="center">$3.523/月</td></tr></tbody></table>
 
 所以结论是显而易见的。
 
 ## 过程
 
-1. 在 Lightsail 创建一个 WordPress 实例，在下方选择最便宜的机器即可。![](/images/blog/lightsail-image-list.png)
+1. 在 Lightsail 创建一个 WordPress 实例，在下方选择最便宜的机器即可。![](/images/blog/wordpress-digitalocean-to-aws/lightsail-image-list.png)
 
 3. 把原来 WordPress 博客上的内容迁移过来。我用了 [All-in-One WP Migration 插件](https://wordpress.org/plugins/all-in-one-wp-migration/)，将导出的文件下载到本地很简单，上传到新博客的时候可能会遇到上传文件大小的限制，插件本身有一篇文章介绍如何提高 WordPress 文件大小的上限，但我试了试不太管用，最后还是修改 `/opt/bitnami/php/etc/php.ini` 中的参数才搞定。具体来说，需要修改 `post_max_size` 和 `upload_max_filesize` 。之后需要重启服务才能生效，这一步可以参考 [bitnami 官方文档](https://docs.bitnami.com/aws/faq/administration/control-services/)的说明。
 

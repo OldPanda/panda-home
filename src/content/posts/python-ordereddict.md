@@ -3,7 +3,7 @@ title: OrderedDict 是如何保证 Key 的插入顺序的
 pubDate: 2020-02-09 14:28 PST
 categories: ["聊聊技术"]
 tags: OrderedDict, Python, 源码阅读
-heroImage: /images/blog/ordered-letters-scaled.jpg
+heroImage: /images/blog/python-ordereddict/ordered-letters-scaled.jpg
 heroImageDescription: Photo by Diomari Madulara on Unsplash
 ---
 

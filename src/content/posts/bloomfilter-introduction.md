@@ -3,7 +3,7 @@ title: 布隆过滤器简介
 pubDate: 2021-08-20 23:13 PST
 categories: ["聊聊技术"]
 tags: 布隆过滤器, 大数据, Bloomfilter, Java, Go, Python
-heroImage: /images/blog/coffee-filter-1-scaled.jpg
+heroImage: /images/blog/bloomfilter-introduction/coffee-filter-1-scaled.jpg
 heroImageDescription: Photo by Thomas Martinsen on Unsplash
 ---
 

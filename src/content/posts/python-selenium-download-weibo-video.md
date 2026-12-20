@@ -3,7 +3,7 @@ title: "Python+Selenium 下载微博视频"
 pubDate: 2020-01-02 21:25 PST
 categories: ["聊聊技术"]
 tags: Python, Reddit, Weibo, Selenium, Data Crawler, 爬虫, 微博
-heroImage: /images/blog/python-spider-scaled.jpg
+heroImage: /images/blog/python-selenium-download-weibo-video/python-spider-scaled.jpg
 heroImageDescription: Photo by Stem List on Unsplash
 ---
 

@@ -3,7 +3,7 @@ title: pRESTd 试用笔记（二）——配置篇
 pubDate: 2022-03-19 16:28 PST
 categories: ["聊聊技术"]
 tags: Go, PostgreSQL, pRESTd, RESTful API, 运维
-heroImage: /images/blog/config-scaled.jpeg
+heroImage: /images/blog/prestd-tutorial-ii/config-scaled.jpeg
 heroImageDescription: Photo by Paul Hanaoka on Unsplash
 ---
 

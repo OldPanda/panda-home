@@ -3,7 +3,7 @@ title: 在 Amazon Linux 2 上运行 PostgreSQL
 pubDate: 2020-04-09 22:44 PST
 categories: ["聊聊技术"]
 tags: AWS, PostgreSQL, Amazon Linux 2, 运维
-heroImage: /images/blog/amazon-toy-scaled.jpg
+heroImage: /images/blog/amazon-linux-2-postgresql/amazon-toy-scaled.jpg
 heroImageDescription: Photo by Daniel Eledut on Unsplash
 ---
 
@@ -17,7 +17,7 @@ heroImageDescription: Photo by Daniel Eledut on Unsplash
 
 <figure>
 
-![](/images/blog/amazon-linux-2-image.png)
+![](/images/blog/amazon-linux-2-postgresql/amazon-linux-2-image.png)
 
 <figcaption>
 

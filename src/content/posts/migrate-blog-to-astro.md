@@ -3,7 +3,7 @@ title: 将博客转移到了 Astro
 pubDate: 2025-02-08 11:20:28 -08:00
 categories: ["随便聊聊"]
 tags: Astro, Blog, Cloudflare
-heroImage: /images/blog/a-dog-in-moving-box.jpg
+heroImage: /images/blog/migrate-blog-to-astro/a-dog-in-moving-box.jpg
 heroImageDescription: Photo by Erda Estremera on Unsplash
 ---
 
@@ -29,7 +29,7 @@ Typography 自带许多社交媒体图标，但还是无法满足我的需求，
 ## 文章标签和图片
 我的每篇文章几乎都带有若干个标签，这样容易归类查找，并且会配上一张或贴题或随意的图片，所以我需要一个专门的页面显示所有标签及某个标签下所有文章的列表，同时打开每篇文章时最开始需要显示图片，比如说下面这样
 
-![](/images/blog/Screenshot_2025-02-12_at_19.49.04.png)
+![](/images/blog/migrate-blog-to-astro/Screenshot_2025-02-12_at_19.49.04.png)
 
 但这个主题没有提供这个功能，那么我只好[自己动手丰衣足食](https://github.com/OldPanda/panda-home/pull/1/commits/8f1047c0bf1850a963a38a14c74d11bf17bf24e8)了。
 

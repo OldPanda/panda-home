@@ -3,7 +3,7 @@ title: 不用 Python 自带的 Dict 实现自己的 HashTable
 pubDate: 2018-12-09 23:00 PST
 categories: ["聊聊技术"]
 tags: Dict, HashTable, Python, Uber, 哈希表, 面经
-heroImage: /images/blog/python-programming.jpg
+heroImage: /images/blog/my-python-dict/python-programming.jpg
 heroImageDescription: Photo by Chris Ried on Unsplash
 ---
 

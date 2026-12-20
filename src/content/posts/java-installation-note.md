@@ -3,7 +3,7 @@ title: Java 在 MacOS 环境下的安装与卸载
 pubDate: 2019-09-17 23:30 PST
 categories: ["聊聊技术"]
 tags: Java, MacOS
-heroImage: /images/blog/java-coffee.jpg
+heroImage: /images/blog/java-installation-note/java-coffee.jpg
 heroImageDescription: Photo by wu yi on Unsplash
 ---
 
