@@ -25,6 +25,7 @@
     "astro": "^7.5.2",
     "astro-seo": "^1.1.0",
     "giscus": "^1.6.0",
+    "katex": "0.19.1",
     "satteri-katex": "^0.3.1",
     "typescript": "~6.0.3",
     "vite": "8.4.4"
