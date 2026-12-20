@@ -3,7 +3,7 @@ title: 如何给 WordPress 站启用 HTTP/2
 pubDate: 2019-09-01 23:03 PST
 categories: ["聊聊技术"]
 tags: 运维, Apache, http2, WordPress
-heroImage: /images/blog/switch-cable-http2.jpg
+heroImage: /images/blog/wordpress-http2/switch-cable-http2.jpg
 heroImageDescription: Photo by Jonathan on Unsplash
 ---
 

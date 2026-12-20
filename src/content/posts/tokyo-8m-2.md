@@ -3,7 +3,7 @@ title: 斗室中的世界——《东京八平米》读后感
 pubDate: 2025-08-06 22:01:22 -07:00
 categories: ["聊聊书籍"]
 tags: 读后感, 东京八平米
-heroImage: /images/blog/sunnyvale-downtown.jpg
+heroImage: /images/blog/tokyo-8m-2/sunnyvale-downtown.jpg
 heroImageDescription: 从公寓楼顶上远眺，最近的楼是梅西百货，后面就是 Target 超市，远处可以看到环绕硅谷的山脉
 ---
 

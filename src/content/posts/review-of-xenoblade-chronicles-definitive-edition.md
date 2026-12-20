@@ -3,7 +3,7 @@ title: 异度神剑终极版
 pubDate: 2023-01-01 23:16 PST
 categories: ["聊聊游戏"]
 tags: Xenoblade Chronicles, 异度神剑, 游戏评测
-heroImage: /images/blog/xenoblade-chronicles-definitive-edition.jpeg
+heroImage: /images/blog/review-of-xenoblade-chronicles-definitive-edition/xenoblade-chronicles-definitive-edition.jpeg
 ---
 
 NeoDB 页面： [https://neodb.social/game/2KbGnfaUBJw9fG6N65jauW](https://neodb.social/game/2KbGnfaUBJw9fG6N65jauW)

@@ -3,7 +3,7 @@ title: “豆瓣电影评级”插件开发始末
 pubDate: 2018-03-23 20:43 PST
 categories: ["随便聊聊"]
 tags: Chrome, Firefox, MPAA, 插件, 豆瓣, IMDb
-heroImage: /images/blog/movie-projector.jpg
+heroImage: /images/blog/mpaa-rating-extension/movie-projector.jpg
 heroImageDescription: Photo by Jeremy Yap on Unsplash
 ---
 
@@ -15,7 +15,7 @@ heroImageDescription: Photo by Jeremy Yap on Unsplash
 
 趁着今天风水好，对插件进行了一些更新，使之支持知乎电影页面的评级。看客可能诧异，知乎不是装逼的地方吗？什么时候有电影信息了？其实这个更新也是临时起意，在浏览电影[《湮灭》](https://www.zhihu.com/topic/20175613/hot)时，发现页面上居然有 IMDb 网站的评分，该标签还是一个 IMDb 页面的链接，这就说明能从网页上找到电影的 IMDb id ，那我自然就不客气了，加了一段有点类似于豆瓣电影页面的解析，同时为了不破坏原有页面的观感，只是提供一个评级的小标签，该标签指向百度百科的 MPAA 介绍页面，这样用户也能轻松了解每个符号代表什么意思。实际效果如图所示
 
-![](/images/blog/WX20180417-153710@2x.png)
+![](/images/blog/mpaa-rating-extension/WX20180417-153710@2x.png)
 
 同时因为插件也开始支持豆瓣之外的网站，继续叫“豆瓣电影评级”不合适，就更名为“MPAA 电影评级”。
 

@@ -3,7 +3,7 @@ title: Bitcask 学习笔记
 pubDate: 2020-08-23 16:40 PST
 categories: ["聊聊技术"]
 tags: Bitcask, Apache Kafka, Apache Zookeeper
-heroImage: /images/blog/data-center-scaled.jpg
+heroImage: /images/blog/bitcask/data-center-scaled.jpg
 heroImageDescription: Photo by Taylor Vick on Unsplash
 ---
 

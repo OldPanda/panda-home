@@ -3,7 +3,7 @@ title: 用 Python 试玩十亿行挑战
 pubDate: 2024-08-25 18:54 PST
 categories: ["聊聊技术"]
 tags: Python, 1brc, 十亿行挑战, The One Billion Row Challenge
-heroImage: /images/blog/1-Billion-Row-Challenge.jpg
+heroImage: /images/blog/1brc-python/1-Billion-Row-Challenge.jpg
 ---
 
 最近用 Python 玩了一下[十亿行挑战](https://www.morling.dev/blog/one-billion-row-challenge/)，并在本地环境上将用时从将近八分钟优化到半分钟出头，在这期间了解了很多以前不知道的 Python 技巧，所以记录下来方便后续参考。

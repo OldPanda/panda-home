@@ -3,7 +3,7 @@ title: 开通 AdSense 一周后，这个博客赚了多少广告费？
 pubDate: 2023-01-07 16:00 PST
 categories: ["随便聊聊"]
 tags: 闷声大发财, Google AdSense
-heroImage: /images/blog/show-money-scaled.jpg
+heroImage: /images/blog/how-much-did-i-earn-from-google-adsense-one-week-after-enabling-it/show-money-scaled.jpg
 heroImageDescription: Photo by Alexander Mils on Unsplash
 ---
 
@@ -20,7 +20,7 @@ heroImageDescription: Photo by Alexander Mils on Unsplash
 
 <figure>
 
-![](/images/blog/adsense-image-2.png)
+![](/images/blog/how-much-did-i-earn-from-google-adsense-one-week-after-enabling-it/adsense-image-2.png)
 
 <figcaption>
 
@@ -36,7 +36,7 @@ Google AdSense Report
 
 <figure>
 
-![](/images/blog/adsense-image-1-1024x577.png)
+![](/images/blog/how-much-did-i-earn-from-google-adsense-one-week-after-enabling-it/adsense-image-1-1024x577.png)
 
 <figcaption>
 

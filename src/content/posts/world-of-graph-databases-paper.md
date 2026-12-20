@@ -3,7 +3,7 @@ title: 从工业界的视角看图数据库的现状与发展
 pubDate: 2022-12-18 20:14 PST
 categories: ["聊聊技术"]
 tags: Papers, Graph Database, 图数据库, 大数据
-heroImage: /images/blog/graph-visualization-1.png
+heroImage: /images/blog/world-of-graph-databases-paper/graph-visualization-1.png
 heroImageDescription: Credit to https://www.b3-ds.com/graph-database-in-healthcare/
 ---
 
@@ -21,7 +21,7 @@ heroImageDescription: Credit to https://www.b3-ds.com/graph-database-in-healthca
 
 - 机器学习：将图的结构转化为向量空间用作机器学习模型训练的特征集，比如说 [Graph neural network (GNN)](https://en.wikipedia.org/wiki/Graph_neural_network)
 
-![](/images/blog/Graph-Use-Cases.drawio.png)
+![](/images/blog/world-of-graph-databases-paper/Graph-Use-Cases.drawio.png)
 
 其中 Graph OLTP 和 Graph OLAP 与我们所熟知的 OLTP 和 OLAP 类似，一个是在行的基础上操作，只涉及少量数据，一个是在列的基础上操作，但需要涉及表中所有的记录。
 
@@ -35,7 +35,7 @@ heroImageDescription: Credit to https://www.b3-ds.com/graph-database-in-healthca
 
 前者会把每一个属性用一个节点来表示，点和点之间用有向边来连接；而后者允许在一个节点中存储多个属性，更类似于关系型数据库中的一条记录，而边类似于关系型数据库中连接表中的内容。下图更加直观地表示了这两种模型的不同，
 
-![](/images/blog/graph-db-paper-image.png)
+![](/images/blog/world-of-graph-databases-paper/graph-db-paper-image.png)
 
 可以看到在 Property Graph Model 中 patient 节点可以包含病人的编号和姓名，而这两者在 RDF 模型中表示在不同的节点中，因此使用 Property Graph Model 可以有效节省数据的存储空间，提升查询效率，这也是它在当今业界比 RDF Model 更加流行的原因。
 
@@ -85,13 +85,13 @@ heroImageDescription: Credit to https://www.b3-ds.com/graph-database-in-healthca
 
 论文中总结了一张表格来说明这几种不同的图数据库服务商之间的异同。
 
-![](/images/blog/graph-db-paper-image-1-1024x608.png)
+![](/images/blog/world-of-graph-databases-paper/graph-db-paper-image-1-1024x608.png)
 
 ## 图数据库的分类
 
 关于目前的图数据库产品，主要有两种不同的分类方式。
 
-![](/images/blog/Graph-Database-Solution-Space.drawio.png)
+![](/images/blog/world-of-graph-databases-paper/Graph-Database-Solution-Space.drawio.png)
 
 ### Native vs. Hybrid
 
@@ -103,7 +103,7 @@ Native 指的是产品从最底层的查询和存储引擎开始都是为了图�
 
 基于此，上述的各家厂商可以按下图分类。
 
-![](/images/blog/graph-db-paper-image-2.png)
+![](/images/blog/world-of-graph-databases-paper/graph-db-paper-image-2.png)
 
 ## Benchmarks
 

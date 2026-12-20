@@ -3,7 +3,7 @@ title: pRESTd 试用笔记（三）——查询篇
 pubDate: 2022-03-27 23:25 PST
 categories: ["聊聊技术"]
 tags: Go, PostgreSQL, pRESTd, RESTful API, 运维
-heroImage: /images/blog/magnifier-scaled.jpeg
+heroImage: /images/blog/prestd-tutorial-iii/magnifier-scaled.jpeg
 heroImageDescription: Photo by Ali Bakhtiari on Unsplash
 ---
 

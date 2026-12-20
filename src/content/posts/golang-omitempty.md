@@ -3,7 +3,7 @@ title: Golang 的 "omitempty" 关键字略解
 pubDate: 2019-12-11 23:09 PST
 categories: ["聊聊技术"]
 tags: Go, JSON, omitempty
-heroImage: /images/blog/Asian_Art_Museum-scaled.jpeg
+heroImage: /images/blog/golang-omitempty/Asian_Art_Museum-scaled.jpeg
 heroImageDescription: By Bjjung - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=38817272
 ---
 

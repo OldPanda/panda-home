@@ -3,7 +3,7 @@ title: 用 Python Flask 和 ngrok 快速搭建一个可用的 web 服务
 pubDate: 2017-09-27 14:39:00 PST
 categories: ["聊聊技术"]
 tags: DigitalOcean, Flask, ngrok, Python
-heroImage: /images/blog/matrix.jpg
+heroImage: /images/blog/python-flask-ngrok-web/matrix.jpg
 heroImageDescription: Photo by Markus Spiske on Unsplash
 ---
 

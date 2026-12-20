@@ -3,7 +3,7 @@ title: 调度场算法
 pubDate: 2020-11-29 17:33 PST
 categories: ["聊聊技术"]
 tags: Python, LeetCode, Dijkstra, 调度场算法, 逆波兰表达式, 算法
-heroImage: /images/blog/shunting-yard-scaled.jpg
+heroImage: /images/blog/shunting-yard-algorithm/shunting-yard-scaled.jpg
 heroImageDescription: Photo by Bruno Kelzer on Unsplash
 ---
 

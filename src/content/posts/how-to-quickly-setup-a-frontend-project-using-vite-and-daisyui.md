@@ -3,7 +3,7 @@ title: 用 Vite + DaisyUI 快速搭建前端工程
 pubDate: 2023-02-12 14:36 PST
 categories: ["聊聊技术"]
 tags: daisyUI, Tailwind CSS, TypeScript, Vite, Vue.js
-heroImage: /images/blog/og-image-announcing-vite3.png
+heroImage: /images/blog/how-to-quickly-setup-a-frontend-project-using-vite-and-daisyui/og-image-announcing-vite3.png
 heroImageDescription: "Credit: https://vitejs.dev/blog/announcing-vite3.html"
 ---
 
@@ -41,7 +41,7 @@ pnpm run dev
 
 <figure>
 
-![](/images/blog/localhost_5174_-1024x754.png)
+![](/images/blog/how-to-quickly-setup-a-frontend-project-using-vite-and-daisyui/localhost_5174_-1024x754.png)
 
 <figcaption>
 
@@ -164,7 +164,7 @@ const count = ref(0)
 
 <figure>
 
-![](/images/blog/vite-daisyui-image.png)
+![](/images/blog/how-to-quickly-setup-a-frontend-project-using-vite-and-daisyui/vite-daisyui-image.png)
 
 <figcaption>
 

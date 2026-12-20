@@ -3,7 +3,7 @@ title: 记一次 Airflow 性能调优
 pubDate: 2021-06-30 23:00 PST
 categories: ["聊聊技术"]
 tags: Apache Airflow, Google Cloud Composer
-heroImage: /images/blog/airflow-logo-cropped.png
+heroImage: /images/blog/airflow-performance-tuning/airflow-logo-cropped.png
 ---
 
 本文基于运行在 [Google Cloud Composer](https://cloud.google.com/composer/) 上的 [Airflow 1.10.15](https://airflow.apache.org/docs/apache-airflow/1.10.15/) 。

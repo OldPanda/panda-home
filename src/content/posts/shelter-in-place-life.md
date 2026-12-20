@@ -3,7 +3,7 @@ title: 人在湾区，没有 Switch 就不能愉快地宅家了吗？
 pubDate: 2020-04-07 22:38 PST
 categories: ["聊聊游戏"]
 tags: 旧金山湾区, 生活, Nintendo Switch, 任天堂
-heroImage: /images/blog/please-stay-home-scaled.jpg
+heroImage: /images/blog/shelter-in-place-life/please-stay-home-scaled.jpg
 heroImageDescription: Photo by Copper and Wild on Unsplash
 ---
 

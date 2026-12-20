@@ -3,7 +3,7 @@ title: 用 VitePress 重写 Douban Book+ 主页
 pubDate: 2023-08-27 20:12 PST
 categories: ["聊聊技术"]
 tags: Vue.js, VitePress, Douban Book+, 插件
-heroImage: /images/blog/douban-book-plus-homepage.png
+heroImage: /images/blog/revamp-douban-book-plus-homepage-using-vitepress/douban-book-plus-homepage.png
 ---
 
 > 新地址： [https://doubanbook.plus/](https://doubanbook.plus/)
