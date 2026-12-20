@@ -1,9 +1,9 @@
 import cloudflare from '@astrojs/cloudflare'
+import { satteri } from '@astrojs/markdown-satteri'
 import mdx from '@astrojs/mdx'
 import sitemap from '@astrojs/sitemap'
 import { defineConfig } from 'astro/config'
-import rehypeKatex from 'rehype-katex'
-import remarkMath from 'remark-math'
+import { satteriKatex } from 'satteri-katex'
 import UnoCSS from 'unocss/astro'
 import { themeConfig } from './src/.config'
 
@@ -14,12 +14,10 @@ export default defineConfig({
   base: '/',
 
   markdown: {
-    remarkPlugins: [
-      remarkMath,
-    ],
-    rehypePlugins: [
-      rehypeKatex,
-    ],
+    processor: satteri({
+      features: { math: true, rawHtml: true },
+      mdastPlugins: [satteriKatex()],
+    }),
     shikiConfig: {
       theme: 'dracula',
       wrap: true,
