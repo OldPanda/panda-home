@@ -3,7 +3,7 @@ title: 会说话的数据—— D3.js 折腾小记
 pubDate: 2019-02-05 01:48 PST
 categories: ["聊聊技术"]
 tags: D3.js, Data Visualization, Data-Driven Documents, Histogram, 数据可视化, 直方图
-heroImage: /images/blog/data-chart.jpg
+heroImage: /images/blog/d3js-histogram/data-chart.jpg
 heroImageDescription: Photo by Isaac Smith on Unsplash
 ---
 
@@ -17,7 +17,7 @@ D3 的名字由来从它的官网就能看出来， Data-Driven Documents ，三
 
 <figure>
 
-![](/images/blog/duration.png)
+![](/images/blog/d3js-histogram/duration.png)
 
 <figcaption>
 
@@ -164,7 +164,7 @@ g.append("g")
 
 到此为止，打开 `index.html` 就可以看到一个漂亮的坐标轴
 
-![](/images/blog/histogram-axis.png)
+![](/images/blog/d3js-histogram/histogram-axis.png)
 
 在添加数据之前，我期望每个柱子有这样一个效果，默认显示为蓝色，当鼠标移上去的时候会变成棕色，采用一点 css 技巧（当然是从别处借鉴来的）
 
@@ -198,7 +198,7 @@ g.selectAll('.bar')
 
 先上结果
 
-![](/images/blog/histogram-complete.png)
+![](/images/blog/d3js-histogram/histogram-complete.png)
 
 到此为止，我们就有了一个看起来还行的直方图，横轴是数字在数组中的坐标，纵轴是数字的值，完整的代码我放在了 [JSFiddle](https://jsfiddle.net/jsa7obxg/) 上。通过实现这么一个简单的例子，可以看出要想用好 D3.js ，首先要对 SVG 有一个非常深入的了解，需要熟悉每种图形的画法，组成方式等， D3.js 本身并不画图，而是通过包装对 DOM 的操作大大简化了画图的流程。当然，要想制作出富有表现力的图形，深厚的前端功力也是必不可少的。
 

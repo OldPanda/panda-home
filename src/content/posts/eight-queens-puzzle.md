@@ -3,7 +3,7 @@ title: 八皇后问题
 pubDate: 2020-12-12 17:04 PST
 categories: ["聊聊技术"]
 tags: Python, 八皇后问题, 后翼弃兵, 回溯法, 算法
-heroImage: /images/blog/queens-gambit-scaled.jpg
+heroImage: /images/blog/eight-queens-puzzle/queens-gambit-scaled.jpg
 ---
 
 最近 Netflix 又出品了一部新剧，并在[豆瓣](https://movie.douban.com/subject/32579283/)上获得了 9.0 的高分，叫[《后翼弃兵》](https://www.netflix.com/title/80234304)。讲的是从小在孤儿院长大的主角拥有着不凡的国际象棋天赋，在她的天赋被发现挖掘之后一路走到了国际象棋世界冠军的故事。说到国际象棋，作为一名程序员，自然而然就想到了计算机的经典问题——[八皇后问题](https://zh.wikipedia.org/wiki/%E5%85%AB%E7%9A%87%E5%90%8E%E9%97%AE%E9%A2%98)。
@@ -12,7 +12,7 @@ heroImage: /images/blog/queens-gambit-scaled.jpg
 
 <figure>
 
-![](/images/blog/eight-queens-image-1.png)
+![](/images/blog/eight-queens-puzzle/eight-queens-image-1.png)
 
 <figcaption>
 

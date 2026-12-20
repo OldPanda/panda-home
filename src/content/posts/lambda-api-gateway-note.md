@@ -3,7 +3,7 @@ title: AWS Lambda + API Gateway 搭建 Restful API 折腾记录
 pubDate: 2020-03-02 23:20 PST
 categories: ["聊聊技术"]
 tags: AWS, Go, Amazon API Gateway, AWS Lambda, 运维
-heroImage: /images/blog/books-scaled.jpg
+heroImage: /images/blog/lambda-api-gateway-note/books-scaled.jpg
 heroImageDescription: Photo by Ed Robertson on Unsplash
 ---
 
@@ -15,11 +15,11 @@ heroImageDescription: Photo by Ed Robertson on Unsplash
 
 首先，创建一个新的 Lambda 函数
 
-![](/images/blog/lambda-api-gateway-image.png)
+![](/images/blog/lambda-api-gateway-note/lambda-api-gateway-image.png)
 
 名字随便起一个，叫 `isbnConverter` ， Runtime 选择 `Go 1.x` 。然后需要为 Lambda 函数添加触发器，选择 API Gateway ，然后出现如下所示的界面。
 
-![](/images/blog/lambda-api-gateway-image-1.png)
+![](/images/blog/lambda-api-gateway-note/lambda-api-gateway-image-1.png)
 
 似乎 HTTP API 是个新东西，更加轻量，对账单更加友好，反正这次是尝试新鲜事物，所以选择这个。如果打算求稳，建议用右边的 REST API ，但目测两者的使用上不会有太大不同。创建完成后，页面自动跳转回 Lambda ，可以看到在下方出现了一个 API Gateway 的板块，同时也提供给我们一个 API 可以调用，格式类似于
 
@@ -33,7 +33,7 @@ https://*******.execute-api.us-west-2.amazonaws.com/default/isbnConverter
 
 我们当然不满足于此，我们希望能把 10 位的 ISBN 号转换成对应的 13 位。先来配置 API Gateway ，然后编写相关的代码。到 API Gateway 的路由配置页面，将 endpoint 接受的方法从 `ANY` 改成 `GET` ，因为只是一个简单的转换，不需要支持那么多花里胡哨的方法。
 
-![](/images/blog/lambda-api-gateway-image-2.png)
+![](/images/blog/lambda-api-gateway-note/lambda-api-gateway-image-2.png)
 
 然后发送几个请求确保设置生效了
 
@@ -50,11 +50,11 @@ Hello from Lambda!%
 
 刚刚我们发请求的时候，不得不写下这一长串的 `https://**_*_**.execute-api.us-west-2.amazonaws.com` ，自己手头既然有域名，为什么不直接绑定上去呢？ API Gateway 提供了这样的功能，找到自定义域名，把想要绑定的域名加上去，因为是一个 API endpoint ，所以决定使用 `api.old-panda.com`
 
-![](/images/blog/lambda-api-gateway-image-3.png)
+![](/images/blog/lambda-api-gateway-note/lambda-api-gateway-image-3.png)
 
 ACM 证书可以用 [AWS Certificate Manager](https://aws.amazon.com/certificate-manager/) 签一个，操作非常直观方便。接下来还要给自定义域名添加路径映射，我添加的是
 
-![](/images/blog/lambda-api-gateway-image-4.png)
+![](/images/blog/lambda-api-gateway-note/lambda-api-gateway-image-4.png)
 
 这样当我们访问 `https://api.old-panda.com/book` 的时候，会被自动替换为 `https://**_*_**.execute-api.us-west-2.amazonaws.com/default` 。要达到最后的效果，还差一步，就是 DNS 配置，否则当看到 `api.old-panda.com` 时，域名服务器无从解析到 AWS 为我们自动生成的地址。到 [AWS Route 53](https://aws.amazon.com/route53/) 添加一条新的 CNAME 记录，子域名自然是 `api.old-panda.com` ，映射到的目标地址是 API Gateway 自定义域名界面上的 **Target Domain Name** ，这里很容易跟 API 页面的 **Invoke URL** 混淆，这俩 URL 的格式非常相似，再次强调， DNS 的 CNAME 配置要映射到自定义域名界面上的 **Target Domain Name** 而**不是** **Invoke URL**！
 

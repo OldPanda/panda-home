@@ -3,7 +3,7 @@ title: 在旧金山湾区更新中国护照的经历
 pubDate: 2022-12-20 21:33 PST
 categories: ["随便聊聊"]
 tags: 护照更新, 旧金山湾区
-heroImage: /images/blog/chinese-passport.jpg
+heroImage: /images/blog/renew-chinese-passport-in-the-us/chinese-passport.jpg
 heroImageDescription: Credit to https://georgiachinesevisa.org
 ---
 

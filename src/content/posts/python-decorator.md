@@ -3,7 +3,7 @@ title: 深入浅出 Python 装饰器
 pubDate: 2019-05-06 22:47 PST
 categories: ["聊聊技术"]
 tags: Decorator, Python, 装饰器, 源码阅读
-heroImage: /images/blog/decoration.jpg
+heroImage: /images/blog/python-decorator/decoration.jpg
 heroImageDescription: Photo by Megan Hodges on Unsplash
 ---
 

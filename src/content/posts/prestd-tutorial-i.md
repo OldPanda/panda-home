@@ -3,7 +3,7 @@ title: pRESTd 试用笔记（一）——安装篇
 pubDate: 2022-03-12 15:00 PST
 categories: ["聊聊技术"]
 tags: Go, PostgreSQL, pRESTd, RESTful API, 运维
-heroImage: /images/blog/girl-and-computer-scaled.jpeg
+heroImage: /images/blog/prestd-tutorial-i/girl-and-computer-scaled.jpeg
 heroImageDescription: Photo by Maxim Ilyahov on Unsplash
 ---
 

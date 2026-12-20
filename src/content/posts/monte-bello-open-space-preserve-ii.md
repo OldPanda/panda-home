@@ -3,7 +3,7 @@ title: 再游湾区西山岭
 pubDate: 2019-09-21 19:38 PST
 categories: ["聊聊旅行"]
 tags: Monte Bello Open Space Preserve, 游记, 湾区
-heroImage: /images/blog/monte-bello-ii.jpg
+heroImage: /images/blog/monte-bello-open-space-preserve-ii/monte-bello-ii.jpg
 heroImageDescription: Photo by Katie Meek, The Chronicle
 ---
 

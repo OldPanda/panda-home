@@ -3,7 +3,7 @@ title: 《松弛感》读后感
 pubDate: 2023-08-07 21:43 PST
 categories: ["聊聊书籍"]
 tags: 松弛感, 读后感
-heroImage: /images/blog/girl-on-swing-scaled.jpg
+heroImage: /images/blog/chillax/girl-on-swing-scaled.jpg
 heroImageDescription: Photo by Artem Beliaikin on Unsplash
 ---
 
@@ -21,7 +21,7 @@ Tinyfool 是一名资深程序员，早在九十年代就开始写程序，后�
 
 <figure>
 
-![](/images/blog/chillax-image-646x1024.png)
+![](/images/blog/chillax/chillax-image-646x1024.png)
 
 <figcaption>
 
@@ -43,4 +43,4 @@ Tinyfool 是一名资深程序员，早在九十年代就开始写程序，后�
 
 （广告时间）对了，如果购买纸质版不方便，也可以阅读电子版，现在这本书上架了微信读书，豆瓣阅读和得到。只需要安装 [Douban Book+ 浏览器插件](https://doubanbook.plus)，就也可以在你的豆瓣读书页面的右侧显示如下所示的“在线阅读”栏目，欢迎大家安装使用。
 
-![](/images/blog/chillax-image-1-1024x376.png)
+![](/images/blog/chillax/chillax-image-1-1024x376.png)

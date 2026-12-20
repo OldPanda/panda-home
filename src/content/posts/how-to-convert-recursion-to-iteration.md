@@ -3,7 +3,7 @@ title: 如何将递归转成迭代
 pubDate: 2021-10-28 22:00 PST
 categories: ["聊聊技术"]
 tags: iteration, recursion, LeetCode, Python, 迭代, 递归, 算法
-heroImage: /images/blog/stone-stack-scaled.jpeg
+heroImage: /images/blog/how-to-convert-recursion-to-iteration/stone-stack-scaled.jpeg
 heroImageDescription: Photo by Sean Stratton on Unsplash
 ---
 

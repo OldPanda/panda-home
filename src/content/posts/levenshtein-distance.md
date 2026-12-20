@@ -3,7 +3,7 @@ title: 如何实现 git 命令行的联想功能
 pubDate: 2020-05-22 16:06 PST
 categories: ["聊聊技术"]
 tags: Python, cli, Git, Levenshtein distance, 莱文斯坦距离, 算法
-heroImage: /images/blog/git-ui-scaled.jpg
+heroImage: /images/blog/levenshtein-distance/git-ui-scaled.jpg
 heroImageDescription: Photo by Yancy Min on Unsplash
 ---
 

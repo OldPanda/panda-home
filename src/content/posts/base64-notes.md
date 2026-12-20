@@ -3,7 +3,7 @@ title: Base64 编码学习笔记（ Java 实现）
 pubDate: 2020-02-14 20:54 PST
 categories: ["聊聊技术"]
 tags: Base64, Java
-heroImage: /images/blog/matrix-coding-scaled.jpg
+heroImage: /images/blog/base64-notes/matrix-coding-scaled.jpg
 heroImageDescription: Photo by Markus Spiske on Unsplash
 ---
 

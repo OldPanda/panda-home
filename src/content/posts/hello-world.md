@@ -3,7 +3,7 @@ title: 将博客转移到了 WordPress
 pubDate: 2017-08-28 06:25:00 PST
 categories: ["随便聊聊"]
 tags: DigitalOcean, WordPress
-heroImage: /images/blog/keyboard-notebook.jpg
+heroImage: /images/blog/hello-world/keyboard-notebook.jpg
 heroImageDescription: Photo by Lukas Blazek on Unsplash
 ---
 

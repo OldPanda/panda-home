@@ -3,7 +3,7 @@ title: 将微博同步至 Twitter
 pubDate: 2020-09-20 22:44 PST
 categories: ["随便聊聊"]
 tags: AWS, IFTTT, Python, Twitter, 微博, Integromat
-heroImage: /images/blog/weibo-twitter-sync.png
+heroImage: /images/blog/sync-weibo-to-twitter/weibo-twitter-sync.png
 ---
 
 ## 2021/02/15 更新

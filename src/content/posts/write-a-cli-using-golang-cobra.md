@@ -3,7 +3,7 @@ title: 用 Cobra 写一个命令行工具
 pubDate: 2022-02-12 22:24 PST
 categories: ["聊聊技术"]
 tags: cli, Cobra, Go, 调度场算法
-heroImage: /images/blog/abacus-1.jpeg
+heroImage: /images/blog/write-a-cli-using-golang-cobra/abacus-1.jpeg
 heroImageDescription: Photo by https://pixabay.com/photos/abacus-asian-culture-counting-frame-7019994/
 ---
 

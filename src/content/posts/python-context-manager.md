@@ -3,7 +3,7 @@ title: 理解 Python 的上下文管理器
 pubDate: 2019-04-17 22:31 PST
 categories: ["聊聊技术"]
 tags: Context Manager, Python, with, 上下文管理器
-heroImage: /images/blog/files.jpg
+heroImage: /images/blog/python-context-manager/files.jpg
 heroImageDescription: Photo by Beatriz Pérez Moya on Unsplash
 ---
 

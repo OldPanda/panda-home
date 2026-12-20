@@ -3,7 +3,7 @@ title: Python 的魔术方法
 pubDate: 2018-12-16 23:05 PST
 categories: ["聊聊技术"]
 tags: Dict, Python, Magic methods
-heroImage: /images/blog/magic-harry-potter.jpg
+heroImage: /images/blog/python-magic-methods/magic-harry-potter.jpg
 heroImageDescription: Photo by Sarah Ehlers on Unsplash
 ---
 

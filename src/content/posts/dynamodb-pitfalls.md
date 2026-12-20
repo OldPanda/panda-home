@@ -3,7 +3,7 @@ title: DynamoDB 中遇到的“坑”
 pubDate: 2017-10-29 14:39:00 PST
 categories: ["聊聊技术"]
 tags: boto3, DynamoDB, database, AWS, Python
-heroImage: /images/blog/care-pitfalls.jpg
+heroImage: /images/blog/dynamodb-pitfalls/care-pitfalls.jpg
 heroImageDescription: Photo by Kevin Ku on Unsplash
 ---
 

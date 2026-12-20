@@ -3,7 +3,7 @@ title: 要成为野兽，首先要有经济基础
 pubDate: 2020-08-16 14:13 PST
 categories: ["随便聊聊"]
 tags: kemonare, 无法成为野兽的我们
-heroImage: /images/blog/kemonare.jpg
+heroImage: /images/blog/kemonare/kemonare.jpg
 ---
 
 最近和家里领导一起刷完了日剧[《无法成为野兽的我们》](https://neodb.social/tv/season/4Y6aoqj57HWgNqbOALs1Dk)，作为社畜大军一员，这部剧的每一集都让我产生了无比大的触动。看这部电视剧，关注的重点不应该是剧里演出来的那一部分，而是没有说的部分。最后的结局看似喜剧，但每个人都无法逃离。

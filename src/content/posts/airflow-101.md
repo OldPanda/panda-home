@@ -3,7 +3,7 @@ title: Airflow 初探
 pubDate: 2018-10-26 23:18 PST
 categories: ["聊聊技术"]
 tags: Python, Apache Airflow
-heroImage: /images/blog/work-table.jpg
+heroImage: /images/blog/airflow-101/work-table.jpg
 heroImageDescription: Photo by Lauren Mancke on Unsplash
 ---
 
