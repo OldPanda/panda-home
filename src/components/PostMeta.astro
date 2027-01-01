@@ -24,14 +24,18 @@ const tagList = post.data.tags ?? []
     <span>{t(post.data.modDate ? 'updated_at' : 'posted_at')}</span>
     <time>{formatDate(post.data.modDate ?? post.data.pubDate)}</time>
     {categoryList.map((category) => <PostCategory category={category} />)}
-    <br>
-    <span>{t("Tags")}: {tagList.map((tag) => <PostTag tag={tag} />)}</span>
-    {post.data.heroImage && (
-      <br>
-      <img src={post.data.heroImage} alt={post.data.title} />
-      <div style="text-align: center; color: gray;">
-        <span>{post.data.heroImageDescription}</span>
-      </div>
-    )}
+    <br />
+    <span>{t('Tags')}: {tagList.map((tag) => <PostTag tag={tag} />)}</span>
+    {
+      post.data.heroImage && (
+        <>
+          <br />
+          <img src={post.data.heroImage} alt={post.data.title} style="display: block; margin-bottom: 0;" />
+          <div style="margin-top: 0.35rem; text-align: center; color: gray;">
+            <span>{post.data.heroImageDescription}</span>
+          </div>
+        </>
+      )
+    }
   </div>
 </header>
