@@ -84,6 +84,6 @@
     "pre-commit": "pnpm lint-staged"
   },
   "lint-staged": {
-    "*": "eslint --fix"
+    "*.{js,mjs,cjs,ts,tsx,jsx,astro,vue,json,jsonc,yml,yaml,toml,css,md,html,mdx}": "eslint --fix"
   }
 }
